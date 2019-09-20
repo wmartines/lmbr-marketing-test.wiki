@@ -9,7 +9,7 @@
 ## OBS: 
 _Cada produto e filtro deve ser um teste, ex. Produto:Ferramenta, Filtro: Menor Preço = 1 teste;_
                                              _Produto:Ferramenta, Filtro: Maior Preço = 2 teste;_
-                                             _Produto:Cortina, Filtro: Menor Preço = 4 teste;_
-                                             _Produto:Cortina, Filtro: Maior Preço = 5 teste;_
-_E para cada teste printar os produtos encontrados;_
+                                             _Produto:Cortina, Filtro: Menor Preço = 3 teste;_
+                                             _Produto:Cortina, Filtro: Maior Preço = 4 teste;_
+_E para cada teste printar os produtos encontrados no console;_
 
