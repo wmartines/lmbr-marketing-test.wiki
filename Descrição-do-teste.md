@@ -1,10 +1,10 @@
-# 1  - Acessar a url "https://www.leroymerlin.com.br/";
+###  1  - Acessar a url "https://www.leroymerlin.com.br/";
 
-# 2  - Pesquisar por dois produtos, a sua escolha;
+###  2  - Pesquisar por dois produtos, a sua escolha;
 
-# 3  - Cada produto deve ter a busca ordernada por maior, e menor preço;
+###  3  - Cada produto deve ter a busca ordernada por maior, e menor preço;
 
-# 4  - Após filtrado printar no console o nome e o valor dos produtos;
+###  4  - Após filtrado printar no console o nome e o valor dos produtos;
 
 ## OBS: 
 _Cada produto e filtro deve ser um teste, ex. Produto:Ferramenta, Filtro: Menor Preço = 1 teste;_
